@@ -1,0 +1,9 @@
+name = "TokenAuction"
+version = "1.0.0"
+defaultTargets = ["TokenAuction"]
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.34.0-rc2"
+[[lean_lib]]
+name = "TokenAuction"

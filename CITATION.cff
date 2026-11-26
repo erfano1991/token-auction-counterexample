@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Please cite the research note and the edition used."
+type: software
+title: "A smooth counterexample for real-bid token auctions"
+authors:
+  - family-names: Oliaei
+    given-names: Erfan
+version: "1.0.0"
+date-released: "2026-11-26"
+repository-code: "https://github.com/erfano1991/token-auction-counterexample"
+url: "https://github.com/erfano1991/token-auction-counterexample/releases/tag/v1.0.0"
+keywords:
+  - mechanism design
+  - token auctions
+  - Lean 4
+  - formal verification
+preferred-citation:
+  type: report
+  title: "A smooth counterexample for real-bid token auctions"
+  authors:
+    - family-names: Oliaei
+      given-names: Erfan
+  year: 2026
+  month: 11
+  edition: "1"
+  version: "1.0.0"
+  url: "https://github.com/erfano1991/token-auction-counterexample/releases/tag/v1.0.0"
